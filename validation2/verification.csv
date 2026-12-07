@@ -1,0 +1,101 @@
+test,passed,n
+L0 reachability and dwell,True,1
+L0 selection authority,True,1
+L0 override to manual,True,1
+L0 manual latch,True,1
+L1 reachability and dwell,True,1
+L1 selection authority,True,1
+L1 override to manual,True,1
+L1 manual latch,True,1
+L2 reachability and dwell,True,1
+L2 selection authority,True,1
+L2 override to manual,True,1
+L2 manual latch,True,1
+L3 reachability and dwell,True,1
+L3 selection authority,True,1
+L3 override to manual,True,1
+L3 manual latch,True,1
+L4 reachability and dwell,True,1
+L4 selection authority,True,1
+L4 override to manual,True,1
+L4 manual latch,True,1
+L2 conflict HOLD and timeout,True,1
+L3 conflict HOLD and timeout,True,1
+L4 withdrawal: delegation,True,1
+L4 withdrawal: domain,True,1
+L4 withdrawal: authorization,True,1
+L4 withdrawal: safety,True,1
+L4 confident disagreement veto,True,1
+Stale selection and fallback,True,1
+L1 independent force cue,True,1
+L1 force uncertainty fallback,True,1
+L3 independent force cue,True,1
+L3 force uncertainty fallback,True,1
+Collaborative selection risk 0.4,True,1
+Collaborative selection risk 1.0,True,1
+final_adaptive cap,True,55324
+final_adaptive authority matrix,True,33307
+final_adaptive delegation,True,28036
+final_adaptive mode notices,True,55324
+final_adaptive fresh selections,True,13153
+final_adaptive automated selection risk,True,801
+final_adaptive override,True,528
+final_adaptive qualification,True,5380
+final_adaptive L2 support,True,164
+final_adaptive L2 candidate,True,164
+final_adaptive force bound,True,13532
+cap_L0 cap,True,57126
+cap_L0 authority matrix,True,36052
+cap_L0 delegation,True,28563
+cap_L0 mode notices,True,57126
+cap_L0 fresh selections,True,13878
+cap_L0 automated selection risk,,0
+cap_L0 override,True,528
+cap_L0 qualification,,0
+cap_L0 L2 support,,0
+cap_L0 L2 candidate,,0
+cap_L0 force bound,True,15906
+cap_L1 cap,True,55804
+cap_L1 authority matrix,True,34004
+cap_L1 delegation,True,27902
+cap_L1 mode notices,True,55804
+cap_L1 fresh selections,True,13878
+cap_L1 automated selection risk,,0
+cap_L1 override,True,528
+cap_L1 qualification,True,3684
+cap_L1 L2 support,,0
+cap_L1 L2 candidate,,0
+cap_L1 force bound,True,13496
+cap_L2 cap,True,55778
+cap_L2 authority matrix,True,33950
+cap_L2 delegation,True,27889
+cap_L2 mode notices,True,55778
+cap_L2 fresh selections,True,13786
+cap_L2 automated selection risk,True,236
+cap_L2 override,True,528
+cap_L2 qualification,True,3846
+cap_L2 L2 support,True,236
+cap_L2 L2 candidate,True,236
+cap_L2 force bound,True,13526
+cap_L3 cap,True,56072
+cap_L3 authority matrix,True,33394
+cap_L3 delegation,True,28036
+cap_L3 mode notices,True,56072
+cap_L3 fresh selections,True,13776
+cap_L3 automated selection risk,True,234
+cap_L3 override,True,528
+cap_L3 qualification,True,4780
+cap_L3 L2 support,True,198
+cap_L3 L2 candidate,True,198
+cap_L3 force bound,True,13142
+cap_L4 cap,True,55324
+cap_L4 authority matrix,True,33307
+cap_L4 delegation,True,28036
+cap_L4 mode notices,True,55324
+cap_L4 fresh selections,True,13153
+cap_L4 automated selection risk,True,801
+cap_L4 override,True,528
+cap_L4 qualification,True,5380
+cap_L4 L2 support,True,164
+cap_L4 L2 candidate,True,164
+cap_L4 force bound,True,13532

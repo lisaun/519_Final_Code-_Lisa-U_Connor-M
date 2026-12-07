@@ -1,0 +1,2 @@
+records,expected_participants,participants_with_dead_channels,total_dead_channels,total_recovered_segments,expected_segments_per_record,qc_excluded,decoder_complete,all_11_qc_records
+11,11,2,4,792,72,0,11,True

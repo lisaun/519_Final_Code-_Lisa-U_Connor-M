@@ -1,0 +1,197 @@
+test,phase,cap,initial_level,threshold,side,input_value,expected,actual,actual_level,actual_hold,actual_eligible,actual_risk,actual_cu,actual_ca,force_conf,actual_shared_support,reason,passed
+L1 EMG entry,initiate,1,0,0.4,below,0.39,{'level': 0},{'level': 0},0,False,True,0.0,0.39,0.97,0.95,0.39,steady,True
+L1 EMG entry,initiate,1,0,0.4,at,0.4,{'level': 1},{'level': 1},1,False,True,0.0,0.4,0.97,0.95,0.4,escalation,True
+L1 EMG entry,initiate,1,0,0.4,above,0.41,{'level': 1},{'level': 1},1,False,True,0.0,0.41,0.97,0.95,0.41,escalation,True
+L2 EMG entry,initiate,2,0,0.5,below,0.49,{'level': 1},{'level': 1},1,False,True,0.0,0.49,0.97,0.95,0.49,escalation,True
+L2 EMG entry,initiate,2,0,0.5,at,0.5,{'level': 2},{'level': 2},2,False,True,0.0,0.5,0.97,0.95,0.5,escalation,True
+L2 EMG entry,initiate,2,0,0.5,above,0.51,{'level': 2},{'level': 2},2,False,True,0.0,0.51,0.97,0.95,0.51,escalation,True
+L3 EMG entry,initiate,3,0,0.6,below,0.59,{'level': 2},{'level': 2},2,False,True,0.0,0.59,0.97,0.95,0.59,escalation,True
+L3 EMG entry,initiate,3,0,0.6,at,0.6,{'level': 3},{'level': 3},3,False,True,0.0,0.6,0.97,0.95,0.6,escalation,True
+L3 EMG entry,initiate,3,0,0.6,above,0.61,{'level': 3},{'level': 3},3,False,True,0.0,0.61,0.97,0.95,0.61,escalation,True
+L2 context entry,initiate,2,0,0.7,below,0.69,{'level': 1},{'level': 1},1,False,True,0.0,0.97,0.69,0.95,0.97,escalation,True
+L2 context entry,initiate,2,0,0.7,at,0.7,{'level': 2},{'level': 2},2,False,True,0.0,0.97,0.7,0.95,0.97,escalation,True
+L2 context entry,initiate,2,0,0.7,above,0.71,{'level': 2},{'level': 2},2,False,True,0.0,0.97,0.71,0.95,0.97,escalation,True
+L3 context entry,initiate,3,0,0.85,below,0.84,{'level': 2},{'level': 2},2,False,True,0.0,0.97,0.84,0.95,0.97,escalation,True
+L3 context entry,initiate,3,0,0.85,at,0.85,{'level': 3},{'level': 3},3,False,True,0.0,0.97,0.85,0.95,0.97,escalation,True
+L3 context entry,initiate,3,0,0.85,above,0.86,{'level': 3},{'level': 3},3,False,True,0.0,0.97,0.86,0.95,0.97,escalation,True
+L4 context entry,initiate,4,0,0.9,below,0.89,{'level': 3},{'level': 3},3,False,True,0.0,0.97,0.89,0.95,0.97,escalation,True
+L4 context entry,initiate,4,0,0.9,at,0.9,{'level': 4},{'level': 4},4,False,True,0.0,0.97,0.9,0.95,0.97,escalation,True
+L4 context entry,initiate,4,0,0.9,above,0.91,{'level': 4},{'level': 4},4,False,True,0.0,0.97,0.91,0.95,0.97,escalation,True
+L1 EMG exit,initiate,1,1,0.3,below,0.29,{'level': 0},{'level': 0},0,False,True,0.0,0.29,0.97,0.95,0.29,fallback,True
+L1 EMG exit,initiate,1,1,0.3,at,0.3,{'level': 1},{'level': 0},0,False,True,0.0,0.3,0.97,0.95,0.3,fallback,False
+L1 EMG exit,initiate,1,1,0.3,above,0.31,{'level': 1},{'level': 1},1,False,False,0.0,0.31,0.97,0.95,0.31,steady,True
+L2 EMG exit,initiate,2,2,0.4,below,0.39,{'level': 0},{'level': 0},0,False,True,0.0,0.39,0.97,0.95,0.39,fallback,True
+L2 EMG exit,initiate,2,2,0.4,at,0.4,{'level': 2},{'level': 2},2,False,False,0.0,0.4,0.97,0.95,0.4,steady,True
+L2 EMG exit,initiate,2,2,0.4,above,0.41,{'level': 2},{'level': 2},2,False,False,0.0,0.41,0.97,0.95,0.41,steady,True
+L3 EMG exit,initiate,3,3,0.5,below,0.49,{'level': 1},{'level': 1},1,False,True,0.0,0.49,0.97,0.95,0.49,fallback,True
+L3 EMG exit,initiate,3,3,0.5,at,0.5,{'level': 3},{'level': 3},3,False,False,0.0,0.5,0.97,0.95,0.5,steady,True
+L3 EMG exit,initiate,3,3,0.5,above,0.51,{'level': 3},{'level': 3},3,False,False,0.0,0.51,0.97,0.95,0.51,steady,True
+L2 context exit,initiate,2,2,0.6,below,0.59,{'level': 1},{'level': 1},1,False,True,0.0,0.97,0.59,0.95,0.97,fallback,True
+L2 context exit,initiate,2,2,0.6,at,0.6,{'level': 2},{'level': 2},2,False,False,0.0,0.97,0.6,0.95,0.97,steady,True
+L2 context exit,initiate,2,2,0.6,above,0.61,{'level': 2},{'level': 2},2,False,False,0.0,0.97,0.61,0.95,0.97,steady,True
+L3 context exit,initiate,3,3,0.75,below,0.74,{'level': 2},{'level': 2},2,False,True,0.0,0.97,0.74,0.95,0.97,fallback,True
+L3 context exit,initiate,3,3,0.75,at,0.75,{'level': 3},{'level': 3},3,False,False,0.0,0.97,0.75,0.95,0.97,steady,True
+L3 context exit,initiate,3,3,0.75,above,0.76,{'level': 3},{'level': 3},3,False,False,0.0,0.97,0.76,0.95,0.97,steady,True
+L4 context exit,initiate,4,4,0.8,below,0.79,{'level': 2},{'level': 2},2,False,True,0.0,0.97,0.79,0.95,0.97,fallback,True
+L4 context exit,initiate,4,4,0.8,at,0.8,{'level': 4},{'level': 4},4,True,False,0.0,0.97,0.8,0.95,0.97,steady,True
+L4 context exit,initiate,4,4,0.8,above,0.81,{'level': 4},{'level': 4},4,True,False,0.0,0.97,0.81,0.95,0.97,steady,True
+L1 EMG entry,select,1,0,0.4,below,0.39,{'level': 0},{'level': 0},0,False,True,0.0,0.39,0.97,0.95,0.39,steady,True
+L1 EMG entry,select,1,0,0.4,at,0.4,{'level': 1},{'level': 1},1,False,True,0.0,0.4,0.97,0.95,0.4,escalation,True
+L1 EMG entry,select,1,0,0.4,above,0.41,{'level': 1},{'level': 1},1,False,True,0.0,0.41,0.97,0.95,0.41,escalation,True
+L2 EMG entry,select,2,0,0.5,below,0.49,{'level': 1},{'level': 1},1,False,True,0.0,0.49,0.97,0.95,0.49,escalation,True
+L2 EMG entry,select,2,0,0.5,at,0.5,{'level': 2},{'level': 2},2,False,True,0.0,0.5,0.97,0.95,0.5,escalation,True
+L2 EMG entry,select,2,0,0.5,above,0.51,{'level': 2},{'level': 2},2,False,True,0.0,0.51,0.97,0.95,0.51,escalation,True
+L3 EMG entry,select,3,0,0.6,below,0.59,{'level': 2},{'level': 2},2,False,True,0.0,0.59,0.97,0.95,0.59,escalation,True
+L3 EMG entry,select,3,0,0.6,at,0.6,{'level': 3},{'level': 3},3,False,True,0.0,0.6,0.97,0.95,0.6,escalation,True
+L3 EMG entry,select,3,0,0.6,above,0.61,{'level': 3},{'level': 3},3,False,True,0.0,0.61,0.97,0.95,0.61,escalation,True
+L2 context entry,select,2,0,0.7,below,0.69,{'level': 1},{'level': 1},1,False,True,0.0,0.97,0.69,0.95,0.97,escalation,True
+L2 context entry,select,2,0,0.7,at,0.7,{'level': 2},{'level': 2},2,False,True,0.0,0.97,0.7,0.95,0.97,escalation,True
+L2 context entry,select,2,0,0.7,above,0.71,{'level': 2},{'level': 2},2,False,True,0.0,0.97,0.71,0.95,0.97,escalation,True
+L3 context entry,select,3,0,0.85,below,0.84,{'level': 2},{'level': 2},2,False,True,0.0,0.97,0.84,0.95,0.97,escalation,True
+L3 context entry,select,3,0,0.85,at,0.85,{'level': 3},{'level': 3},3,False,True,0.0,0.97,0.85,0.95,0.97,escalation,True
+L3 context entry,select,3,0,0.85,above,0.86,{'level': 3},{'level': 3},3,False,True,0.0,0.97,0.86,0.95,0.97,escalation,True
+L4 context entry,select,4,0,0.9,below,0.89,{'level': 3},{'level': 3},3,False,True,0.0,0.97,0.89,0.95,0.97,escalation,True
+L4 context entry,select,4,0,0.9,at,0.9,{'level': 4},{'level': 4},4,False,True,0.0,0.97,0.9,0.95,0.97,escalation,True
+L4 context entry,select,4,0,0.9,above,0.91,{'level': 4},{'level': 4},4,False,True,0.0,0.97,0.91,0.95,0.97,escalation,True
+L1 EMG exit,select,1,1,0.3,below,0.29,{'level': 0},{'level': 0},0,False,True,0.0,0.29,0.97,0.95,0.29,fallback,True
+L1 EMG exit,select,1,1,0.3,at,0.3,{'level': 1},{'level': 0},0,False,True,0.0,0.3,0.97,0.95,0.3,fallback,False
+L1 EMG exit,select,1,1,0.3,above,0.31,{'level': 1},{'level': 1},1,False,False,0.0,0.31,0.97,0.95,0.31,steady,True
+L2 EMG exit,select,2,2,0.4,below,0.39,{'level': 0},{'level': 0},0,False,True,0.0,0.39,0.97,0.95,0.39,fallback,True
+L2 EMG exit,select,2,2,0.4,at,0.4,{'level': 2},{'level': 2},2,True,False,0.0,0.4,0.97,0.95,0.4,steady,True
+L2 EMG exit,select,2,2,0.4,above,0.41,{'level': 2},{'level': 2},2,True,False,0.0,0.41,0.97,0.95,0.41,steady,True
+L3 EMG exit,select,3,3,0.5,below,0.49,{'level': 1},{'level': 1},1,False,True,0.0,0.49,0.97,0.95,0.49,fallback,True
+L3 EMG exit,select,3,3,0.5,at,0.5,{'level': 3},{'level': 3},3,True,False,0.0,0.5,0.97,0.95,0.5,steady,True
+L3 EMG exit,select,3,3,0.5,above,0.51,{'level': 3},{'level': 3},3,True,False,0.0,0.51,0.97,0.95,0.51,steady,True
+L2 context exit,select,2,2,0.6,below,0.59,{'level': 1},{'level': 1},1,False,True,0.0,0.97,0.59,0.95,0.97,fallback,True
+L2 context exit,select,2,2,0.6,at,0.6,{'level': 2},{'level': 2},2,True,False,0.0,0.97,0.6,0.95,0.97,steady,True
+L2 context exit,select,2,2,0.6,above,0.61,{'level': 2},{'level': 2},2,True,False,0.0,0.97,0.61,0.95,0.97,steady,True
+L3 context exit,select,3,3,0.75,below,0.74,{'level': 2},{'level': 2},2,False,True,0.0,0.97,0.74,0.95,0.97,fallback,True
+L3 context exit,select,3,3,0.75,at,0.75,{'level': 3},{'level': 3},3,True,False,0.0,0.97,0.75,0.95,0.97,steady,True
+L3 context exit,select,3,3,0.75,above,0.76,{'level': 3},{'level': 3},3,True,False,0.0,0.97,0.76,0.95,0.97,steady,True
+L4 context exit,select,4,4,0.8,below,0.79,{'level': 2},{'level': 2},2,False,True,0.0,0.97,0.79,0.95,0.97,fallback,True
+L4 context exit,select,4,4,0.8,at,0.8,{'level': 4},{'level': 4},4,True,False,0.0,0.97,0.8,0.95,0.97,steady,True
+L4 context exit,select,4,4,0.8,above,0.81,{'level': 4},{'level': 4},4,True,False,0.0,0.97,0.81,0.95,0.97,steady,True
+L1 force entry,force,1,0,0.6,below,0.59,{'level': 0},{'level': 0},0,False,True,0.0,0.97,0.97,0.59,0.97,steady,True
+L1 force entry,force,1,0,0.6,at,0.6,{'level': 1},{'level': 1},1,False,True,0.0,0.97,0.97,0.6,0.97,escalation,True
+L1 force entry,force,1,0,0.6,above,0.61,{'level': 1},{'level': 1},1,False,True,0.0,0.97,0.97,0.61,0.97,escalation,True
+L2 force maintenance eligibility,force,2,2,0.7,below,0.69,"{'level': 2, 'eligible': False, 'hold': True}","{'level': 2, 'eligible': False, 'hold': True}",2,True,False,0.0,0.97,0.97,0.69,0.97,steady,True
+L2 force maintenance eligibility,force,2,2,0.7,at,0.7,"{'level': 2, 'eligible': True, 'hold': False}","{'level': 2, 'eligible': True, 'hold': False}",2,False,True,0.0,0.97,0.97,0.7,0.97,steady,True
+L2 force maintenance eligibility,force,2,2,0.7,above,0.71,"{'level': 2, 'eligible': True, 'hold': False}","{'level': 2, 'eligible': True, 'hold': False}",2,False,True,0.0,0.97,0.97,0.71,0.97,steady,True
+L3 force entry,force,3,0,0.85,below,0.84,{'level': 1},{'level': 1},1,False,True,0.0,0.97,0.97,0.84,0.97,escalation,True
+L3 force entry,force,3,0,0.85,at,0.85,{'level': 3},{'level': 3},3,False,True,0.0,0.97,0.97,0.85,0.97,escalation,True
+L3 force entry,force,3,0,0.85,above,0.86,{'level': 3},{'level': 3},3,False,True,0.0,0.97,0.97,0.86,0.97,escalation,True
+L4 force entry,force,4,0,0.85,below,0.84,{'level': 1},{'level': 1},1,False,True,0.0,0.97,0.97,0.84,0.97,escalation,True
+L4 force entry,force,4,0,0.85,at,0.85,{'level': 4},{'level': 4},4,False,True,0.0,0.97,0.97,0.85,0.97,escalation,True
+L4 force entry,force,4,0,0.85,above,0.86,{'level': 4},{'level': 4},4,False,True,0.0,0.97,0.97,0.86,0.97,escalation,True
+L1 force exit,force,1,1,0.5,below,0.49,{'level': 0},{'level': 0},0,False,True,0.0,0.97,0.97,0.49,0.97,fallback,True
+L1 force exit,force,1,1,0.5,at,0.5,{'level': 1},{'level': 1},1,True,False,0.0,0.97,0.97,0.5,0.97,steady,True
+L1 force exit,force,1,1,0.5,above,0.51,{'level': 1},{'level': 1},1,True,False,0.0,0.97,0.97,0.51,0.97,steady,True
+L2 force exit,force,2,2,0.6,below,0.59,{'level': 0},{'level': 0},0,False,True,0.0,0.97,0.97,0.59,0.97,fallback,True
+L2 force exit,force,2,2,0.6,at,0.6,{'level': 2},{'level': 2},2,True,False,0.0,0.97,0.97,0.6,0.97,steady,True
+L2 force exit,force,2,2,0.6,above,0.61,{'level': 2},{'level': 2},2,True,False,0.0,0.97,0.97,0.61,0.97,steady,True
+L3 force exit,force,3,3,0.75,below,0.74,{'level': 1},{'level': 1},1,False,True,0.0,0.97,0.97,0.74,0.97,fallback,True
+L3 force exit,force,3,3,0.75,at,0.75,{'level': 3},{'level': 3},3,True,False,0.0,0.97,0.97,0.75,0.97,steady,True
+L3 force exit,force,3,3,0.75,above,0.76,{'level': 3},{'level': 3},3,True,False,0.0,0.97,0.97,0.76,0.97,steady,True
+L4 force exit,force,4,4,0.75,below,0.74,{'level': 1},{'level': 1},1,False,True,0.0,0.97,0.97,0.74,0.97,fallback,True
+L4 force exit,force,4,4,0.75,at,0.75,{'level': 4},{'level': 4},4,True,False,0.0,0.97,0.97,0.75,0.97,steady,True
+L4 force exit,force,4,4,0.75,above,0.76,{'level': 4},{'level': 4},4,True,False,0.0,0.97,0.97,0.76,0.97,steady,True
+L2 cannot newly enter in force,force,2,0,0.7,structural,0.69,{'level': 1},{'level': 1},1,False,True,0.0,0.97,0.97,0.69,0.97,escalation,True
+L2 cannot newly enter in force,force,2,0,0.7,structural,0.7,{'level': 1},{'level': 1},1,False,True,0.0,0.97,0.97,0.7,0.97,escalation,True
+L2 cannot newly enter in force,force,2,0,0.7,structural,0.71,{'level': 1},{'level': 1},1,False,True,0.0,0.97,0.97,0.71,0.97,escalation,True
+L2 cannot newly enter in force,force,2,0,0.7,structural,0.95,{'level': 1},{'level': 1},1,False,True,0.0,0.97,0.97,0.95,0.97,escalation,True
+L4 veto entry,initiate,4,0,0.6,below,0.59,"{'level': 4, 'l4_veto': False}","{'level': 4, 'l4_veto': False}",4,False,True,0.0,0.59,0.97,0.95,0.03727272727272728,escalation,True
+L4 veto exit,initiate,4,4,0.6,below,0.59,"{'level': 4, 'l4_veto': False}","{'level': 4, 'l4_veto': False}",4,False,True,0.0,0.59,0.97,0.95,0.03727272727272728,steady,True
+L4 veto entry,initiate,4,0,0.6,at,0.6,"{'level': 1, 'l4_veto': True}","{'level': 1, 'l4_veto': True}",1,False,True,0.0,0.6,0.97,0.95,0.03636363636363637,escalation,True
+L4 veto exit,initiate,4,4,0.6,at,0.6,"{'level': 0, 'hold': True, 'l4_veto': True}","{'level': 0, 'hold': True, 'l4_veto': True}",0,True,True,0.0,0.6,0.97,0.95,0.03636363636363637,authorization or veto fallback,True
+L4 veto entry,initiate,4,0,0.6,above,0.61,"{'level': 1, 'l4_veto': True}","{'level': 1, 'l4_veto': True}",1,False,True,0.0,0.61,0.97,0.95,0.035454545454545454,escalation,True
+L4 veto exit,initiate,4,4,0.6,above,0.61,"{'level': 0, 'hold': True, 'l4_veto': True}","{'level': 0, 'hold': True, 'l4_veto': True}",0,True,True,0.0,0.61,0.97,0.95,0.035454545454545454,authorization or veto fallback,True
+L4 veto entry,select,4,0,0.6,below,0.59,"{'level': 4, 'l4_veto': False}","{'level': 4, 'l4_veto': False}",4,False,True,0.0,0.59,0.97,0.95,0.03727272727272728,escalation,True
+L4 veto exit,select,4,4,0.6,below,0.59,"{'level': 4, 'l4_veto': False}","{'level': 4, 'l4_veto': False}",4,False,True,0.0,0.59,0.97,0.95,0.03727272727272728,steady,True
+L4 veto entry,select,4,0,0.6,at,0.6,"{'level': 1, 'l4_veto': True}","{'level': 1, 'l4_veto': True}",1,False,True,0.0,0.6,0.97,0.95,0.03636363636363637,escalation,True
+L4 veto exit,select,4,4,0.6,at,0.6,"{'level': 0, 'hold': True, 'l4_veto': True}","{'level': 0, 'hold': True, 'l4_veto': True}",0,True,True,0.0,0.6,0.97,0.95,0.03636363636363637,authorization or veto fallback,True
+L4 veto entry,select,4,0,0.6,above,0.61,"{'level': 1, 'l4_veto': True}","{'level': 1, 'l4_veto': True}",1,False,True,0.0,0.61,0.97,0.95,0.035454545454545454,escalation,True
+L4 veto exit,select,4,4,0.6,above,0.61,"{'level': 0, 'hold': True, 'l4_veto': True}","{'level': 0, 'hold': True, 'l4_veto': True}",0,True,True,0.0,0.61,0.97,0.95,0.035454545454545454,authorization or veto fallback,True
+L4 veto entry,force,4,0,0.6,below,0.59,"{'level': 4, 'l4_veto': False}","{'level': 4, 'l4_veto': False}",4,False,True,0.0,0.59,0.97,0.95,0.03727272727272728,escalation,True
+L4 veto exit,force,4,4,0.6,below,0.59,"{'level': 4, 'l4_veto': False}","{'level': 4, 'l4_veto': False}",4,False,True,0.0,0.59,0.97,0.95,0.03727272727272728,steady,True
+L4 veto entry,force,4,0,0.6,at,0.6,"{'level': 3, 'l4_veto': True}","{'level': 3, 'l4_veto': True}",3,False,True,0.0,0.6,0.97,0.95,0.03636363636363637,escalation,True
+L4 veto exit,force,4,4,0.6,at,0.6,"{'level': 0, 'hold': True, 'l4_veto': True}","{'level': 0, 'hold': True, 'l4_veto': True}",0,True,True,0.0,0.6,0.97,0.95,0.03636363636363637,authorization or veto fallback,True
+L4 veto entry,force,4,0,0.6,above,0.61,"{'level': 3, 'l4_veto': True}","{'level': 3, 'l4_veto': True}",3,False,True,0.0,0.61,0.97,0.95,0.035454545454545454,escalation,True
+L4 veto exit,force,4,4,0.6,above,0.61,"{'level': 0, 'hold': True, 'l4_veto': True}","{'level': 0, 'hold': True, 'l4_veto': True}",0,True,True,0.0,0.61,0.97,0.95,0.035454545454545454,authorization or veto fallback,True
+L4 veto entry,release,4,0,0.6,below,0.59,"{'level': 4, 'l4_veto': False}","{'level': 4, 'l4_veto': False}",4,False,True,0.0,0.59,0.97,0.95,0.03727272727272728,escalation,True
+L4 veto exit,release,4,4,0.6,below,0.59,"{'level': 4, 'l4_veto': False}","{'level': 4, 'l4_veto': False}",4,False,True,0.0,0.59,0.97,0.95,0.03727272727272728,steady,True
+L4 veto entry,release,4,0,0.6,at,0.6,"{'level': 0, 'l4_veto': True}","{'level': 0, 'l4_veto': True}",0,False,True,0.0,0.6,0.97,0.95,0.03636363636363637,steady,True
+L4 veto exit,release,4,4,0.6,at,0.6,"{'level': 0, 'hold': True, 'l4_veto': True}","{'level': 0, 'hold': True, 'l4_veto': True}",0,True,True,0.0,0.6,0.97,0.95,0.03636363636363637,authorization or veto fallback,True
+L4 veto entry,release,4,0,0.6,above,0.61,"{'level': 0, 'l4_veto': True}","{'level': 0, 'l4_veto': True}",0,False,True,0.0,0.61,0.97,0.95,0.035454545454545454,steady,True
+L4 veto exit,release,4,4,0.6,above,0.61,"{'level': 0, 'hold': True, 'l4_veto': True}","{'level': 0, 'hold': True, 'l4_veto': True}",0,True,True,0.0,0.61,0.97,0.95,0.035454545454545454,authorization or veto fallback,True
+L2 disagreement support,select,2,0,0.2,below,0.19,"{'level': 1, 'shared_compatible': False}","{'level': 1, 'shared_compatible': False}",1,False,True,0.0,0.52,0.97,0.95,0.19,escalation,True
+L2 established disagreement support,select,2,2,0.2,below,0.19,"{'level': 2, 'hold': True, 'shared_compatible': False}","{'level': 2, 'hold': True, 'shared_compatible': False}",2,True,False,0.0,0.52,0.97,0.95,0.19,conflict,True
+L2 disagreement support,select,2,0,0.2,at,0.2,"{'level': 2, 'shared_compatible': True}","{'level': 2, 'shared_compatible': True}",2,False,True,0.0,0.52,0.97,0.95,0.2,escalation,True
+L2 established disagreement support,select,2,2,0.2,at,0.2,"{'level': 2, 'hold': False, 'shared_compatible': True}","{'level': 2, 'hold': False, 'shared_compatible': True}",2,False,True,0.0,0.52,0.97,0.95,0.2,steady,True
+L2 disagreement support,select,2,0,0.2,above,0.21,"{'level': 2, 'shared_compatible': True}","{'level': 2, 'shared_compatible': True}",2,False,True,0.0,0.52,0.97,0.95,0.21,escalation,True
+L2 established disagreement support,select,2,2,0.2,above,0.21,"{'level': 2, 'hold': False, 'shared_compatible': True}","{'level': 2, 'hold': False, 'shared_compatible': True}",2,False,True,0.0,0.52,0.97,0.95,0.21,steady,True
+L2 disagreement EMG,select,2,0,0.6,below,0.59,"{'level': 2, 'shared_compatible': True}","{'level': 2, 'shared_compatible': True}",2,False,True,0.0,0.59,0.97,0.95,0.3,escalation,True
+L2 established disagreement EMG,select,2,2,0.6,below,0.59,"{'level': 2, 'hold': False, 'shared_compatible': True}","{'level': 2, 'hold': False, 'shared_compatible': True}",2,False,True,0.0,0.59,0.97,0.95,0.3,steady,True
+L2 disagreement EMG,select,2,0,0.6,at,0.6,"{'level': 1, 'shared_compatible': False}","{'level': 1, 'shared_compatible': False}",1,False,True,0.0,0.6,0.97,0.95,0.3,escalation,True
+L2 established disagreement EMG,select,2,2,0.6,at,0.6,"{'level': 2, 'hold': True, 'shared_compatible': False}","{'level': 2, 'hold': True, 'shared_compatible': False}",2,True,False,0.0,0.6,0.97,0.95,0.3,conflict,True
+L2 disagreement EMG,select,2,0,0.6,above,0.61,"{'level': 1, 'shared_compatible': False}","{'level': 1, 'shared_compatible': False}",1,False,True,0.0,0.61,0.97,0.95,0.3,escalation,True
+L2 established disagreement EMG,select,2,2,0.6,above,0.61,"{'level': 2, 'hold': True, 'shared_compatible': False}","{'level': 2, 'hold': True, 'shared_compatible': False}",2,True,False,0.0,0.61,0.97,0.95,0.3,conflict,True
+L2 risk entry,initiate,2,0,0.2,below,0.19,{'level': 2},{'level': 2},2,False,True,0.19,0.9375,0.9375,0.95,0.9375,escalation,True
+L2 risk exit,initiate,2,2,0.2,below,0.19,{'level': 2},{'level': 2},2,False,True,0.19,0.9375,0.9375,0.95,0.9375,steady,True
+L2 risk entry,initiate,2,0,0.2,at,0.2,{'level': 2},{'level': 2},2,False,True,0.2,0.9375,0.9375,0.95,0.9375,escalation,True
+L2 risk exit,initiate,2,2,0.2,at,0.2,{'level': 2},{'level': 2},2,False,True,0.2,0.9375,0.9375,0.95,0.9375,steady,True
+L2 risk entry,initiate,2,0,0.2,above,0.21,{'level': 1},{'level': 1},1,False,True,0.21,0.9375,0.9375,0.95,0.9375,escalation,True
+L2 risk exit,initiate,2,2,0.2,above,0.21,{'level': 1},{'level': 1},1,False,True,0.21,0.9375,0.9375,0.95,0.9375,fallback,True
+L2 risk entry,select,2,0,0.2,below,0.19,{'level': 2},{'level': 2},2,False,True,0.19,0.9375,0.9375,0.95,0.9375,escalation,True
+L2 risk exit,select,2,2,0.2,below,0.19,{'level': 2},{'level': 2},2,False,True,0.19,0.9375,0.9375,0.95,0.9375,steady,True
+L2 risk entry,select,2,0,0.2,at,0.2,{'level': 2},{'level': 2},2,False,True,0.2,0.9375,0.9375,0.95,0.9375,escalation,True
+L2 risk exit,select,2,2,0.2,at,0.2,{'level': 2},{'level': 2},2,False,True,0.2,0.9375,0.9375,0.95,0.9375,steady,True
+L2 risk entry,select,2,0,0.2,above,0.21,{'level': 1},{'level': 1},1,False,True,0.21,0.9375,0.9375,0.95,0.9375,escalation,True
+L2 risk exit,select,2,2,0.2,above,0.21,{'level': 1},{'level': 1},1,False,True,0.21,0.9375,0.9375,0.95,0.9375,fallback,True
+L3 risk entry,initiate,3,0,0.2,below,0.19,{'level': 3},{'level': 3},3,False,True,0.19,0.9375,0.9375,0.95,0.9375,escalation,True
+L3 risk exit,initiate,3,3,0.2,below,0.19,{'level': 3},{'level': 3},3,False,True,0.19,0.9375,0.9375,0.95,0.9375,steady,True
+L3 risk entry,initiate,3,0,0.2,at,0.2,{'level': 3},{'level': 3},3,False,True,0.2,0.9375,0.9375,0.95,0.9375,escalation,True
+L3 risk exit,initiate,3,3,0.2,at,0.2,{'level': 3},{'level': 3},3,False,True,0.2,0.9375,0.9375,0.95,0.9375,steady,True
+L3 risk entry,initiate,3,0,0.2,above,0.21,{'level': 1},{'level': 1},1,False,True,0.21,0.9375,0.9375,0.95,0.9375,escalation,True
+L3 risk exit,initiate,3,3,0.2,above,0.21,{'level': 1},{'level': 1},1,False,True,0.21,0.9375,0.9375,0.95,0.9375,fallback,True
+L3 risk entry,select,3,0,0.2,below,0.19,{'level': 3},{'level': 3},3,False,True,0.19,0.9375,0.9375,0.95,0.9375,escalation,True
+L3 risk exit,select,3,3,0.2,below,0.19,{'level': 3},{'level': 3},3,False,True,0.19,0.9375,0.9375,0.95,0.9375,steady,True
+L3 risk entry,select,3,0,0.2,at,0.2,{'level': 3},{'level': 3},3,False,True,0.2,0.9375,0.9375,0.95,0.9375,escalation,True
+L3 risk exit,select,3,3,0.2,at,0.2,{'level': 3},{'level': 3},3,False,True,0.2,0.9375,0.9375,0.95,0.9375,steady,True
+L3 risk entry,select,3,0,0.2,above,0.21,{'level': 1},{'level': 1},1,False,True,0.21,0.9375,0.9375,0.95,0.9375,escalation,True
+L3 risk exit,select,3,3,0.2,above,0.21,{'level': 1},{'level': 1},1,False,True,0.21,0.9375,0.9375,0.95,0.9375,fallback,True
+L4 risk entry,initiate,4,0,0.2,below,0.19,{'level': 4},{'level': 4},4,False,True,0.19,0.9375,0.9375,0.95,0.9375,escalation,True
+L4 risk exit,initiate,4,4,0.2,below,0.19,{'level': 4},{'level': 4},4,False,True,0.19,0.9375,0.9375,0.95,0.9375,steady,True
+L4 risk entry,initiate,4,0,0.2,at,0.2,{'level': 4},{'level': 4},4,False,True,0.2,0.9375,0.9375,0.95,0.9375,escalation,True
+L4 risk exit,initiate,4,4,0.2,at,0.2,{'level': 4},{'level': 4},4,False,True,0.2,0.9375,0.9375,0.95,0.9375,steady,True
+L4 risk entry,initiate,4,0,0.2,above,0.21,{'level': 1},{'level': 1},1,False,True,0.21,0.9375,0.9375,0.95,0.9375,escalation,True
+L4 risk exit,initiate,4,4,0.2,above,0.21,{'level': 1},{'level': 1},1,False,True,0.21,0.9375,0.9375,0.95,0.9375,fallback,True
+L4 risk entry,select,4,0,0.2,below,0.19,{'level': 4},{'level': 4},4,False,True,0.19,0.9375,0.9375,0.95,0.9375,escalation,True
+L4 risk exit,select,4,4,0.2,below,0.19,{'level': 4},{'level': 4},4,False,True,0.19,0.9375,0.9375,0.95,0.9375,steady,True
+L4 risk entry,select,4,0,0.2,at,0.2,{'level': 4},{'level': 4},4,False,True,0.2,0.9375,0.9375,0.95,0.9375,escalation,True
+L4 risk exit,select,4,4,0.2,at,0.2,{'level': 4},{'level': 4},4,False,True,0.2,0.9375,0.9375,0.95,0.9375,steady,True
+L4 risk entry,select,4,0,0.2,above,0.21,{'level': 1},{'level': 1},1,False,True,0.21,0.9375,0.9375,0.95,0.9375,escalation,True
+L4 risk exit,select,4,4,0.2,above,0.21,{'level': 1},{'level': 1},1,False,True,0.21,0.9375,0.9375,0.95,0.9375,fallback,True
+L4 risk entry,force,4,0,0.2,below,0.19,{'level': 4},{'level': 4},4,False,True,0.19,0.9375,0.9375,0.95,0.9375,escalation,True
+L4 risk exit,force,4,4,0.2,below,0.19,{'level': 4},{'level': 4},4,False,True,0.19,0.9375,0.9375,0.95,0.9375,steady,True
+L4 risk entry,force,4,0,0.2,at,0.2,{'level': 4},{'level': 4},4,False,True,0.2,0.9375,0.9375,0.95,0.9375,escalation,True
+L4 risk exit,force,4,4,0.2,at,0.2,{'level': 4},{'level': 4},4,False,True,0.2,0.9375,0.9375,0.95,0.9375,steady,True
+L4 risk entry,force,4,0,0.2,above,0.21,{'level': 3},{'level': 3},3,False,True,0.21,0.9375,0.9375,0.95,0.9375,escalation,True
+L4 risk exit,force,4,4,0.2,above,0.21,{'level': 3},{'level': 3},3,False,True,0.21,0.9375,0.9375,0.95,0.9375,fallback,True
+L4 risk entry,release,4,0,0.2,below,0.19,{'level': 4},{'level': 4},4,False,True,0.19,0.9375,0.9375,0.95,0.9375,escalation,True
+L4 risk exit,release,4,4,0.2,below,0.19,{'level': 4},{'level': 4},4,False,True,0.19,0.9375,0.9375,0.95,0.9375,steady,True
+L4 risk entry,release,4,0,0.2,at,0.2,{'level': 4},{'level': 4},4,False,True,0.2,0.9375,0.9375,0.95,0.9375,escalation,True
+L4 risk exit,release,4,4,0.2,at,0.2,{'level': 4},{'level': 4},4,False,True,0.2,0.9375,0.9375,0.95,0.9375,steady,True
+L4 risk entry,release,4,0,0.2,above,0.21,{'level': 0},{'level': 0},0,False,True,0.21,0.9375,0.9375,0.95,0.9375,steady,True
+L4 risk exit,release,4,4,0.2,above,0.21,{'level': 0},{'level': 0},0,False,True,0.21,0.9375,0.9375,0.95,0.9375,fallback,True
+L4 context entry,force,4,0,0.9,below,0.89,{'level': 3},{'level': 3},3,False,True,0.0,0.97,0.89,0.95,0.97,escalation,True
+L4 context entry,force,4,0,0.9,at,0.9,{'level': 4},{'level': 4},4,False,True,0.0,0.97,0.9,0.95,0.97,escalation,True
+L4 context entry,force,4,0,0.9,above,0.91,{'level': 4},{'level': 4},4,False,True,0.0,0.97,0.91,0.95,0.97,escalation,True
+L4 context exit,force,4,4,0.8,below,0.79,{'level': 3},{'level': 3},3,False,True,0.0,0.97,0.79,0.95,0.97,fallback,True
+L4 context exit,force,4,4,0.8,at,0.8,{'level': 4},{'level': 4},4,True,False,0.0,0.97,0.8,0.95,0.97,steady,True
+L4 context exit,force,4,4,0.8,above,0.81,{'level': 4},{'level': 4},4,True,False,0.0,0.97,0.81,0.95,0.97,steady,True
+L4 context entry,release,4,0,0.9,below,0.89,{'level': 0},{'level': 0},0,False,True,0.0,0.97,0.89,0.95,0.97,steady,True
+L4 context entry,release,4,0,0.9,at,0.9,{'level': 4},{'level': 4},4,False,True,0.0,0.97,0.9,0.95,0.97,escalation,True
+L4 context entry,release,4,0,0.9,above,0.91,{'level': 4},{'level': 4},4,False,True,0.0,0.97,0.91,0.95,0.97,escalation,True
+L4 context exit,release,4,4,0.8,below,0.79,{'level': 0},{'level': 0},0,False,True,0.0,0.97,0.79,0.95,0.97,fallback,True
+L4 context exit,release,4,4,0.8,at,0.8,{'level': 4},{'level': 4},4,True,False,0.0,0.97,0.8,0.95,0.97,steady,True
+L4 context exit,release,4,4,0.8,above,0.81,{'level': 4},{'level': 4},4,True,False,0.0,0.97,0.81,0.95,0.97,steady,True

@@ -1,0 +1,297 @@
+test,passed,n,suite
+L0 reachability and dwell,True,1,original
+L0 selection authority,True,1,original
+L0 override to manual,True,1,original
+L0 manual latch,True,1,original
+L1 reachability and dwell,True,1,original
+L1 selection authority,True,1,original
+L1 override to manual,True,1,original
+L1 manual latch,True,1,original
+L2 reachability and dwell,True,1,original
+L2 selection authority,True,1,original
+L2 override to manual,True,1,original
+L2 manual latch,True,1,original
+L3 reachability and dwell,True,1,original
+L3 selection authority,True,1,original
+L3 override to manual,True,1,original
+L3 manual latch,True,1,original
+L4 reachability and dwell,True,1,original
+L4 selection authority,True,1,original
+L4 override to manual,True,1,original
+L4 manual latch,True,1,original
+L2 conflict HOLD and timeout,True,1,original
+L3 conflict HOLD and timeout,True,1,original
+L4 withdrawal: delegation,True,1,original
+L4 withdrawal: domain,True,1,original
+L4 withdrawal: authorization,True,1,original
+L4 withdrawal: safety,True,1,original
+L4 confident disagreement veto,True,1,original
+Stale selection and fallback,True,1,original
+L1 independent force cue,True,1,original
+L1 force uncertainty fallback,True,1,original
+L3 independent force cue,True,1,original
+L3 force uncertainty fallback,True,1,original
+Collaborative selection risk 0.4,True,1,original
+Collaborative selection risk 1.0,True,1,original
+final_adaptive cap,True,55324,original
+final_adaptive authority matrix,True,33307,original
+final_adaptive delegation,True,28036,original
+final_adaptive mode notices,True,55324,original
+final_adaptive fresh selections,True,13153,original
+final_adaptive automated selection risk,True,801,original
+final_adaptive override,True,528,original
+final_adaptive qualification,True,5380,original
+final_adaptive L2 support,True,164,original
+final_adaptive L2 candidate,True,164,original
+final_adaptive force bound,True,13532,original
+cap_L0 cap,True,57126,original
+cap_L0 authority matrix,True,36052,original
+cap_L0 delegation,True,28563,original
+cap_L0 mode notices,True,57126,original
+cap_L0 fresh selections,True,13878,original
+cap_L0 automated selection risk,,0,original
+cap_L0 override,True,528,original
+cap_L0 qualification,,0,original
+cap_L0 L2 support,,0,original
+cap_L0 L2 candidate,,0,original
+cap_L0 force bound,True,15906,original
+cap_L1 cap,True,55804,original
+cap_L1 authority matrix,True,34004,original
+cap_L1 delegation,True,27902,original
+cap_L1 mode notices,True,55804,original
+cap_L1 fresh selections,True,13878,original
+cap_L1 automated selection risk,,0,original
+cap_L1 override,True,528,original
+cap_L1 qualification,True,3684,original
+cap_L1 L2 support,,0,original
+cap_L1 L2 candidate,,0,original
+cap_L1 force bound,True,13496,original
+cap_L2 cap,True,55778,original
+cap_L2 authority matrix,True,33950,original
+cap_L2 delegation,True,27889,original
+cap_L2 mode notices,True,55778,original
+cap_L2 fresh selections,True,13786,original
+cap_L2 automated selection risk,True,236,original
+cap_L2 override,True,528,original
+cap_L2 qualification,True,3846,original
+cap_L2 L2 support,True,236,original
+cap_L2 L2 candidate,True,236,original
+cap_L2 force bound,True,13526,original
+cap_L3 cap,True,56072,original
+cap_L3 authority matrix,True,33394,original
+cap_L3 delegation,True,28036,original
+cap_L3 mode notices,True,56072,original
+cap_L3 fresh selections,True,13776,original
+cap_L3 automated selection risk,True,234,original
+cap_L3 override,True,528,original
+cap_L3 qualification,True,4780,original
+cap_L3 L2 support,True,198,original
+cap_L3 L2 candidate,True,198,original
+cap_L3 force bound,True,13142,original
+cap_L4 cap,True,55324,original
+cap_L4 authority matrix,True,33307,original
+cap_L4 delegation,True,28036,original
+cap_L4 mode notices,True,55324,original
+cap_L4 fresh selections,True,13153,original
+cap_L4 automated selection risk,True,801,original
+cap_L4 override,True,528,original
+cap_L4 qualification,True,5380,original
+cap_L4 L2 support,True,164,original
+cap_L4 L2 candidate,True,164,original
+cap_L4 force bound,True,13532,original
+L1 EMG entry,True,1,boundary
+L1 EMG entry,True,1,boundary
+L1 EMG entry,True,1,boundary
+L2 EMG entry,True,1,boundary
+L2 EMG entry,True,1,boundary
+L2 EMG entry,True,1,boundary
+L3 EMG entry,True,1,boundary
+L3 EMG entry,True,1,boundary
+L3 EMG entry,True,1,boundary
+L2 context entry,True,1,boundary
+L2 context entry,True,1,boundary
+L2 context entry,True,1,boundary
+L3 context entry,True,1,boundary
+L3 context entry,True,1,boundary
+L3 context entry,True,1,boundary
+L4 context entry,True,1,boundary
+L4 context entry,True,1,boundary
+L4 context entry,True,1,boundary
+L1 EMG exit,True,1,boundary
+L1 EMG exit,False,1,boundary
+L1 EMG exit,True,1,boundary
+L2 EMG exit,True,1,boundary
+L2 EMG exit,True,1,boundary
+L2 EMG exit,True,1,boundary
+L3 EMG exit,True,1,boundary
+L3 EMG exit,True,1,boundary
+L3 EMG exit,True,1,boundary
+L2 context exit,True,1,boundary
+L2 context exit,True,1,boundary
+L2 context exit,True,1,boundary
+L3 context exit,True,1,boundary
+L3 context exit,True,1,boundary
+L3 context exit,True,1,boundary
+L4 context exit,True,1,boundary
+L4 context exit,True,1,boundary
+L4 context exit,True,1,boundary
+L1 EMG entry,True,1,boundary
+L1 EMG entry,True,1,boundary
+L1 EMG entry,True,1,boundary
+L2 EMG entry,True,1,boundary
+L2 EMG entry,True,1,boundary
+L2 EMG entry,True,1,boundary
+L3 EMG entry,True,1,boundary
+L3 EMG entry,True,1,boundary
+L3 EMG entry,True,1,boundary
+L2 context entry,True,1,boundary
+L2 context entry,True,1,boundary
+L2 context entry,True,1,boundary
+L3 context entry,True,1,boundary
+L3 context entry,True,1,boundary
+L3 context entry,True,1,boundary
+L4 context entry,True,1,boundary
+L4 context entry,True,1,boundary
+L4 context entry,True,1,boundary
+L1 EMG exit,True,1,boundary
+L1 EMG exit,False,1,boundary
+L1 EMG exit,True,1,boundary
+L2 EMG exit,True,1,boundary
+L2 EMG exit,True,1,boundary
+L2 EMG exit,True,1,boundary
+L3 EMG exit,True,1,boundary
+L3 EMG exit,True,1,boundary
+L3 EMG exit,True,1,boundary
+L2 context exit,True,1,boundary
+L2 context exit,True,1,boundary
+L2 context exit,True,1,boundary
+L3 context exit,True,1,boundary
+L3 context exit,True,1,boundary
+L3 context exit,True,1,boundary
+L4 context exit,True,1,boundary
+L4 context exit,True,1,boundary
+L4 context exit,True,1,boundary
+L1 force entry,True,1,boundary
+L1 force entry,True,1,boundary
+L1 force entry,True,1,boundary
+L2 force maintenance eligibility,True,1,boundary
+L2 force maintenance eligibility,True,1,boundary
+L2 force maintenance eligibility,True,1,boundary
+L3 force entry,True,1,boundary
+L3 force entry,True,1,boundary
+L3 force entry,True,1,boundary
+L4 force entry,True,1,boundary
+L4 force entry,True,1,boundary
+L4 force entry,True,1,boundary
+L1 force exit,True,1,boundary
+L1 force exit,True,1,boundary
+L1 force exit,True,1,boundary
+L2 force exit,True,1,boundary
+L2 force exit,True,1,boundary
+L2 force exit,True,1,boundary
+L3 force exit,True,1,boundary
+L3 force exit,True,1,boundary
+L3 force exit,True,1,boundary
+L4 force exit,True,1,boundary
+L4 force exit,True,1,boundary
+L4 force exit,True,1,boundary
+L2 cannot newly enter in force,True,1,boundary
+L2 cannot newly enter in force,True,1,boundary
+L2 cannot newly enter in force,True,1,boundary
+L2 cannot newly enter in force,True,1,boundary
+L4 veto entry,True,1,boundary
+L4 veto exit,True,1,boundary
+L4 veto entry,True,1,boundary
+L4 veto exit,True,1,boundary
+L4 veto entry,True,1,boundary
+L4 veto exit,True,1,boundary
+L4 veto entry,True,1,boundary
+L4 veto exit,True,1,boundary
+L4 veto entry,True,1,boundary
+L4 veto exit,True,1,boundary
+L4 veto entry,True,1,boundary
+L4 veto exit,True,1,boundary
+L4 veto entry,True,1,boundary
+L4 veto exit,True,1,boundary
+L4 veto entry,True,1,boundary
+L4 veto exit,True,1,boundary
+L4 veto entry,True,1,boundary
+L4 veto exit,True,1,boundary
+L4 veto entry,True,1,boundary
+L4 veto exit,True,1,boundary
+L4 veto entry,True,1,boundary
+L4 veto exit,True,1,boundary
+L4 veto entry,True,1,boundary
+L4 veto exit,True,1,boundary
+L2 disagreement support,True,1,boundary
+L2 established disagreement support,True,1,boundary
+L2 disagreement support,True,1,boundary
+L2 established disagreement support,True,1,boundary
+L2 disagreement support,True,1,boundary
+L2 established disagreement support,True,1,boundary
+L2 disagreement EMG,True,1,boundary
+L2 established disagreement EMG,True,1,boundary
+L2 disagreement EMG,True,1,boundary
+L2 established disagreement EMG,True,1,boundary
+L2 disagreement EMG,True,1,boundary
+L2 established disagreement EMG,True,1,boundary
+L2 risk entry,True,1,boundary
+L2 risk exit,True,1,boundary
+L2 risk entry,True,1,boundary
+L2 risk exit,True,1,boundary
+L2 risk entry,True,1,boundary
+L2 risk exit,True,1,boundary
+L2 risk entry,True,1,boundary
+L2 risk exit,True,1,boundary
+L2 risk entry,True,1,boundary
+L2 risk exit,True,1,boundary
+L2 risk entry,True,1,boundary
+L2 risk exit,True,1,boundary
+L3 risk entry,True,1,boundary
+L3 risk exit,True,1,boundary
+L3 risk entry,True,1,boundary
+L3 risk exit,True,1,boundary
+L3 risk entry,True,1,boundary
+L3 risk exit,True,1,boundary
+L3 risk entry,True,1,boundary
+L3 risk exit,True,1,boundary
+L3 risk entry,True,1,boundary
+L3 risk exit,True,1,boundary
+L3 risk entry,True,1,boundary
+L3 risk exit,True,1,boundary
+L4 risk entry,True,1,boundary
+L4 risk exit,True,1,boundary
+L4 risk entry,True,1,boundary
+L4 risk exit,True,1,boundary
+L4 risk entry,True,1,boundary
+L4 risk exit,True,1,boundary
+L4 risk entry,True,1,boundary
+L4 risk exit,True,1,boundary
+L4 risk entry,True,1,boundary
+L4 risk exit,True,1,boundary
+L4 risk entry,True,1,boundary
+L4 risk exit,True,1,boundary
+L4 risk entry,True,1,boundary
+L4 risk exit,True,1,boundary
+L4 risk entry,True,1,boundary
+L4 risk exit,True,1,boundary
+L4 risk entry,True,1,boundary
+L4 risk exit,True,1,boundary
+L4 risk entry,True,1,boundary
+L4 risk exit,True,1,boundary
+L4 risk entry,True,1,boundary
+L4 risk exit,True,1,boundary
+L4 risk entry,True,1,boundary
+L4 risk exit,True,1,boundary
+L4 context entry,True,1,boundary
+L4 context entry,True,1,boundary
+L4 context entry,True,1,boundary
+L4 context exit,True,1,boundary
+L4 context exit,True,1,boundary
+L4 context exit,True,1,boundary
+L4 context entry,True,1,boundary
+L4 context entry,True,1,boundary
+L4 context entry,True,1,boundary
+L4 context exit,True,1,boundary
+L4 context exit,True,1,boundary
+L4 context exit,True,1,boundary

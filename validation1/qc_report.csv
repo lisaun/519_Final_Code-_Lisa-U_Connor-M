@@ -1,0 +1,12 @@
+subject,channels,nonfinite_fraction,dead_channels,expected_segments,recovered_segments,recovery_fraction,fragmented_segments,short_segments,corrected_label_fraction,eligible,decoder_status
+1,12,0.0,0,72,72,1.0,0,0,0.2455962810265565,True,complete
+2,12,0.0,0,72,72,1.0,0,0,0.12293942132874551,True,complete
+3,12,0.0,0,72,72,1.0,0,0,0.167858979424178,True,complete
+4,12,0.0,0,72,72,1.0,0,0,0.1085593858267531,True,complete
+5,12,0.0,0,72,72,1.0,0,0,0.1503209270825731,True,complete
+6,12,0.0,2,72,72,1.0,0,0,0.10817949737807116,True,complete
+7,12,0.0,2,72,72,1.0,0,0,0.11027835144222804,True,complete
+8,12,0.0,0,72,72,1.0,0,0,0.1362963565125286,True,complete
+9,12,0.0,0,72,72,1.0,0,0,0.18354659259038517,True,complete
+10,12,0.0,0,72,72,1.0,0,0,0.16341031839015346,True,complete
+11,12,0.0,0,72,72,1.0,0,0,0.14976559437426498,True,complete
